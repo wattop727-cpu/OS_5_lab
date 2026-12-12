@@ -4,79 +4,40 @@ This lab demonstrates the four types of C functions based on arguments and retur
 
 ## Question / Lab Sheet
 - [OS_5_lab.pdf](./OS_5_lab.pdf)
-- ![Question](./images/question-1.png)
+
+![Question](./images/question-1.png)
 
 ## Programs
 
 ### 1. No arguments, no return value (`one.c`)
-```c
-#include <stdio.h>
-
-void print_something(void) {
-    printf("No arguments and No return!\n");
-}
-
-int main(void) {
-    print_something();
-    return 0;
-}
-```
-**Output:**
-
-![Output one](./images/output-one.png)
+Source: [`one.c`](./one.c)
 
 ### 2. No arguments, with return value (`two.c`)
-```c
-#include <stdio.h>
-
-int get_fixed_number(void) {
-    return 42;
-}
-
-int main(void) {
-    int n = get_fixed_number();
-    printf("Got: %d\n", n);
-    return 0;
-}
-```
-**Output:**
-
-![Output two](./images/output-two.png)
+Source: [`two.c`](./two.c)
 
 ### 3. With arguments, no return value (`three.c`)
-```c
-#include <stdio.h>
-
-void print_sum(int a, int b) {
-    printf("Sum is: %d\n", a + b);
-}
-
-int main(void) {
-    print_sum(5, 3);
-    return 0;
-}
-```
-**Output:**
-
-![Output three](./images/output-three.png)
+Source: [`three.c`](./three.c)
 
 ### 4. With arguments, with return value (`four.c`)
-```c
-#include <stdio.h>
+Source: [`four.c`](./four.c)
 
-int add(int a, int b) {
-    return a + b;
-}
+## Screenshot Answers (Terminal Output)
 
-int main(void) {
-    int result = add(5, 3);
-    printf("Result: %d\n", result);
-    return 0;
-}
-```
-**Output:**
+### 1) `one.c` output (No arguments, no return)
+![one.c output screenshot](./images/screenshots/screenshot-2026-12-10_21-00-13-foot.png)
 
-![Output four](./images/output-four.png)
+### 2) `two.c` output (No arguments, with return)
+![two.c output screenshot](./images/screenshots/screenshot-2026-12-10_21-02-03-foot.png)
+
+### 3) `three.c` output (With arguments, no return)
+![three.c output screenshot](./images/screenshots/screenshot-2026-12-10_21-03-29-foot.png)
+
+### 4) `four.c` output (With arguments, with return)
+![four.c output screenshot](./images/screenshots/screenshot-2026-12-10_21-05-23-foot.png)
+
+## Task Done (GitHub)
+![GitHub repo screenshot 1](./images/screenshots/screenshot-2026-12-12_20-35-04-google-chrome.png)
+![GitHub repo screenshot 2](./images/screenshots/screenshot-2026-12-12_20-37-54-google-chrome.png)
 
 ## How to compile and run
 ```bash
